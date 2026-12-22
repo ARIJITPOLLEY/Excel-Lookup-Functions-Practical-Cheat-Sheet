@@ -25,9 +25,3 @@ The examples are designed primarily for Microsoft Excel 2021. XLOOKUP and XMATCH
 3. Try each formula using the sample IDs.
 4. Complete the practice exercises.
 5. Adapt the ranges to your own worksheets.
-
-## Important note
-The sample data is fictional and for learning purposes only. Do not upload confidential employer or client data to a public repository.
-
-## Skills demonstrated
-Excel formulas, lookup logic, data retrieval, error handling, documentation and practical spreadsheet problem-solving.
